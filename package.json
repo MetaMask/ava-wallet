@@ -36,7 +36,7 @@
     "cors": "^2.8.5",
     "express": "^4.17.1",
     "instascan": "^1.0.0",
-    "jspdf": "^1.5.3",
+    "jspdf": "^2.5.1",
     "libsodium": "^0.7.6",
     "libsodium-wrappers": "^0.7.6",
     "moment": "^2.26.0",
